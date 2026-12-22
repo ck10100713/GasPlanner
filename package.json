@@ -36,7 +36,7 @@
     "add-to-homescreen": "github:docluv/add-to-homescreen",
     "canvas-confetti": "^1.9.3",
     "lodash": "^4.17.21",
-    "mdb-angular-ui-kit": "^8.0.0",
+    "mdb-angular-ui-kit": "^11.1.0",
     "ngx-clipboard": "^16.0.0",
     "ngx-md": "^19.0.0",
     "plotly.js-dist": "^2.35.3",
@@ -45,7 +45,7 @@
     "zone.js": "^0.15.0"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^19.2.9",
+    "@angular-devkit/build-angular": "^22.3.2",
     "@angular-eslint/builder": "^19.3.0",
     "@angular-eslint/eslint-plugin": "^19.3.0",
     "@angular-eslint/eslint-plugin-template": "^19.3.0",
